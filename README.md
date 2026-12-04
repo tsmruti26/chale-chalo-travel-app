@@ -1,6 +1,6 @@
 # Chalo Chale — Europe Travel Website
 
-A static, responsive travel website with sample European destinations and itineraries. The pages use plain HTML and a shared CSS stylesheet; no build tools or JavaScript are required.
+A responsive travel website with sample European destinations and itineraries. The pages use plain HTML, a shared CSS stylesheet, and a small vanilla JavaScript enhancement for the collapsible mobile navigation. No build tools or external dependencies are required.
 
 ## Pages
 

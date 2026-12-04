@@ -78,6 +78,30 @@ a:focus-visible {
     object-fit: contain;
 }
 
+.nav-toggle {
+    display: none;
+    min-width: 44px;
+    min-height: 44px;
+    align-items: center;
+    justify-content: center;
+    border: 0;
+    padding: 0.55rem 0.85rem;
+    color: var(--white);
+    background: var(--blue);
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.nav-toggle:hover {
+    background: #2879b1;
+}
+
+.nav-toggle:focus-visible {
+    outline: 3px solid #82cfff;
+    outline-offset: 3px;
+}
+
 .site-nav-links {
     display: flex;
     flex-wrap: wrap;
@@ -478,15 +502,32 @@ a:focus-visible {
 
 @media (max-width: 760px) {
     .site-nav {
-        align-items: flex-start;
-        flex-direction: column;
+        align-items: center;
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: space-between;
         gap: 0.45rem;
         padding-block: 0.75rem;
     }
 
     .site-nav-links {
+        width: 100%;
         justify-content: flex-start;
         gap: 0.1rem;
+    }
+
+    .has-mobile-nav .nav-toggle {
+        display: inline-flex;
+    }
+
+    .has-mobile-nav .site-nav-links {
+        display: none;
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .has-mobile-nav .site-nav-links.is-open {
+        display: flex;
     }
 
     .site-nav-links a {
